@@ -1,0 +1,16 @@
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Local databases and backups
+*.db
+*.db-*
+
+# Raw datasets
+01 Raw Data/
+
+# Local settings and private information
+.vscode/
+.env
+.DS_Store
